@@ -1,1 +1,1 @@
-PASTE-YOUR-DEPLOYED-PAPER-URL-HERE
+https://github.com/nivyanaboruah/FlyRank/blob/main/docs/FlyRank_Content_Opportunity_Scoring_Research_Paper.pdf
